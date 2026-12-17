@@ -52,8 +52,8 @@
       .boot ul { padding-left: 18px; }
       .boot a { color: #00ffff; }
     </style>
-    <script type="module" crossorigin src="/assets/index-BaQUUBor.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-CQrDYt18.css">
+    <script type="module" crossorigin src="/assets/index-CSd-I0f2.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BaAb1a0N.css">
   </head>
   <body>
     <div id="app">
@@ -61,8 +61,9 @@
         <p id="boot-line">Skutn OS 95 wordt gestart...</p>
         <script>
           try {
-            if (JSON.parse(localStorage.getItem('samos:v1') || '{}').version === '7') {
-              document.getElementById('boot-line').textContent = 'Skutn OS 7 wordt gestart...'
+            var v = JSON.parse(localStorage.getItem('samos:v1') || '{}').version
+            if (v === '7' || v === 'xp') {
+              document.getElementById('boot-line').textContent = 'Skutn OS ' + v.toUpperCase() + ' wordt gestart...'
             }
           } catch {}
         </script>
